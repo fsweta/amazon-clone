@@ -31,7 +31,7 @@ body {
 }
 
 .logo {
-    background-image: url("images/AMZN_logo.png") ;
+    background-image: url("images/amazon_logo.png") ;
     background-position: center;
     background-repeat: no-repeat;
     background-size: contain;
@@ -316,7 +316,7 @@ ul a {
 }
 
 .logo {
-    background-image: url("AMZN_logo.png") ;
+    background-image: url("images/AMZN_logo.png") ;
     
 }
 
